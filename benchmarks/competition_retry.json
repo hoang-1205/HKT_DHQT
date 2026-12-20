@@ -1,0 +1,295 @@
+{
+  "budget": 100,
+  "lanes": 4,
+  "rows": [
+    {
+      "name": "set_000000",
+      "engine": "dgqt",
+      "seconds": 96.9,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 30,
+      "WA": 1472150.6739,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 30
+        }
+      ]
+    },
+    {
+      "name": "set_000000",
+      "engine": "hkt",
+      "seconds": 6.586,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 30,
+      "WA": 1472150.6739,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 30
+        }
+      ]
+    },
+    {
+      "name": "set_000000",
+      "engine": "it",
+      "seconds": 97.937,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 30,
+      "WA": 1472150.6739,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 30
+        }
+      ]
+    },
+    {
+      "name": "set_000000",
+      "engine": "ultimate",
+      "seconds": 96.755,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 30,
+      "WA": 1472150.6739,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 29
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 30
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 30
+        },
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 29
+        }
+      ]
+    },
+    {
+      "name": "set_000409",
+      "engine": "dgqt",
+      "seconds": 96.848,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 38,
+      "WA": 1288997.3584,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        }
+      ]
+    },
+    {
+      "name": "set_000409",
+      "engine": "hkt",
+      "seconds": 18.94,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 38,
+      "WA": 1288997.3584,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        }
+      ]
+    },
+    {
+      "name": "set_000409",
+      "engine": "it",
+      "seconds": 90.056,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 39,
+      "WA": 1086076.2362,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 39
+        }
+      ]
+    },
+    {
+      "name": "set_000409",
+      "engine": "ultimate",
+      "seconds": 96.86,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 38,
+      "WA": 1288997.3584,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        },
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        }
+      ]
+    },
+    {
+      "name": "set_000999",
+      "engine": "dgqt",
+      "seconds": 96.827,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 19,
+      "WA": 2066959.8595,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        }
+      ]
+    },
+    {
+      "name": "set_000999",
+      "engine": "hkt",
+      "seconds": 17.497,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 19,
+      "WA": 2066959.8595,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        }
+      ]
+    },
+    {
+      "name": "set_000999",
+      "engine": "it",
+      "seconds": 77.546,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 19,
+      "WA": 2066959.8595,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        }
+      ]
+    },
+    {
+      "name": "set_000999",
+      "engine": "ultimate",
+      "seconds": 804.924,
+      "valid": false,
+      "official_json_valid": true,
+      "outcome": "timeout",
+      "sets": 0,
+      "WA": 9000000,
+      "winner": null,
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        }
+      ]
+    }
+  ]
+}

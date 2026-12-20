@@ -1,0 +1,66 @@
+{
+  "budget": 100,
+  "lanes": 3,
+  "rows": [
+    {
+      "name": "set_000000",
+      "engine": "production",
+      "seconds": 5.798,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 30,
+      "WA": 1472150.6739,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 30
+        }
+      ]
+    },
+    {
+      "name": "set_000409",
+      "engine": "production",
+      "seconds": 15.849,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 38,
+      "WA": 1288997.3584,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        }
+      ]
+    },
+    {
+      "name": "set_000999",
+      "engine": "production",
+      "seconds": 14.306,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 19,
+      "WA": 2066959.8595,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "budget": 7,
+  "lanes": 3,
+  "rows": [
+    {
+      "name": "set_000000",
+      "engine": "dgqt",
+      "seconds": 3.902,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 29,
+      "WA": 1723078.9848,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 29
+        }
+      ]
+    },
+    {
+      "name": "set_000000",
+      "engine": "hkt",
+      "seconds": 5.059,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 30,
+      "WA": 1472150.6739,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 30
+        }
+      ]
+    },
+    {
+      "name": "set_000000",
+      "engine": "it",
+      "seconds": 4.916,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 29,
+      "WA": 1723078.9848,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 29
+        }
+      ]
+    },
+    {
+      "name": "set_000000",
+      "engine": "ultimate",
+      "seconds": 5.46,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 29,
+      "WA": 1723078.9848,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 29
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 29
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 29
+        }
+      ]
+    },
+    {
+      "name": "set_000013",
+      "engine": "dgqt",
+      "seconds": 3.909,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 28,
+      "WA": 1554681.9632,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 28
+        }
+      ]
+    },
+    {
+      "name": "set_000013",
+      "engine": "hkt",
+      "seconds": 4.899,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 29,
+      "WA": 1288777.7476,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 29
+        }
+      ]
+    },
+    {
+      "name": "set_000013",
+      "engine": "it",
+      "seconds": 4.978,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 26,
+      "WA": 2086490.3944,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 26
+        }
+      ]
+    },
+    {
+      "name": "set_000013",
+      "engine": "ultimate",
+      "seconds": 5.571,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 28,
+      "WA": 1554681.9632,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 28
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 28
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 26
+        }
+      ]
+    },
+    {
+      "name": "set_000123",
+      "engine": "dgqt",
+      "seconds": 3.818,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 26,
+      "WA": 2178330.8231,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 26
+        }
+      ]
+    },
+    {
+      "name": "set_000123",
+      "engine": "hkt",
+      "seconds": 5.268,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 27,
+      "WA": 1915958.9317,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 27
+        }
+      ]
+    },
+    {
+      "name": "set_000123",
+      "engine": "it",
+      "seconds": 4.959,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 25,
+      "WA": 2440702.7145,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 25
+        }
+      ]
+    },
+    {
+      "name": "set_000123",
+      "engine": "ultimate",
+      "seconds": 5.53,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 26,
+      "WA": 2178330.8231,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 25
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 26
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 25
+        }
+      ]
+    },
+    {
+      "name": "set_000208",
+      "engine": "dgqt",
+      "seconds": 3.826,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 13,
+      "WA": 2332669.4346,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 13
+        }
+      ]
+    },
+    {
+      "name": "set_000208",
+      "engine": "hkt",
+      "seconds": 4.905,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 14,
+      "WA": 1819797.8526,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 14
+        }
+      ]
+    },
+    {
+      "name": "set_000208",
+      "engine": "it",
+      "seconds": 4.878,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 13,
+      "WA": 2332669.4346,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 13
+        }
+      ]
+    },
+    {
+      "name": "set_000208",
+      "engine": "ultimate",
+      "seconds": 5.49,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 14,
+      "WA": 1819797.8526,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 13
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 14
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 13
+        }
+      ]
+    },
+    {
+      "name": "set_000409",
+      "engine": "dgqt",
+      "seconds": 3.902,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 38,
+      "WA": 1288997.3584,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        }
+      ]
+    },
+    {
+      "name": "set_000409",
+      "engine": "hkt",
+      "seconds": 4.942,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 38,
+      "WA": 1288997.3584,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        }
+      ]
+    },
+    {
+      "name": "set_000409",
+      "engine": "it",
+      "seconds": 5.046,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 38,
+      "WA": 1288997.3584,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        }
+      ]
+    },
+    {
+      "name": "set_000409",
+      "engine": "ultimate",
+      "seconds": 5.62,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 38,
+      "WA": 1288997.3584,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 37
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 38
+        }
+      ]
+    },
+    {
+      "name": "set_000625",
+      "engine": "dgqt",
+      "seconds": 4.116,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 21,
+      "WA": 2251357.4866,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 21
+        }
+      ]
+    },
+    {
+      "name": "set_000625",
+      "engine": "hkt",
+      "seconds": 5.173,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 23,
+      "WA": 1608629.6282,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 23
+        }
+      ]
+    },
+    {
+      "name": "set_000625",
+      "engine": "it",
+      "seconds": 5.126,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 22,
+      "WA": 1929993.5574,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 22
+        }
+      ]
+    },
+    {
+      "name": "set_000625",
+      "engine": "ultimate",
+      "seconds": 5.606,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 22,
+      "WA": 1929993.5574,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 21
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 22
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 21
+        }
+      ]
+    },
+    {
+      "name": "set_000702",
+      "engine": "dgqt",
+      "seconds": 4.13,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 16,
+      "WA": 2535744.3072,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 16
+        }
+      ]
+    },
+    {
+      "name": "set_000702",
+      "engine": "hkt",
+      "seconds": 5.635,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 17,
+      "WA": 2131728.3264,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 17
+        }
+      ]
+    },
+    {
+      "name": "set_000702",
+      "engine": "it",
+      "seconds": 5.069,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 17,
+      "WA": 2131728.3264,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 17
+        }
+      ]
+    },
+    {
+      "name": "set_000702",
+      "engine": "ultimate",
+      "seconds": 5.644,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 17,
+      "WA": 2131728.3264,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 16
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 0
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 17
+        }
+      ]
+    },
+    {
+      "name": "set_000767",
+      "engine": "dgqt",
+      "seconds": 4.065,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 33,
+      "WA": 1663704.9698,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 33
+        }
+      ]
+    },
+    {
+      "name": "set_000767",
+      "engine": "hkt",
+      "seconds": 5.086,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 34,
+      "WA": 1441392.9991,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 34
+        }
+      ]
+    },
+    {
+      "name": "set_000767",
+      "engine": "it",
+      "seconds": 5.066,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 32,
+      "WA": 1886016.9404,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 32
+        }
+      ]
+    },
+    {
+      "name": "set_000767",
+      "engine": "ultimate",
+      "seconds": 5.639,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 33,
+      "WA": 1663704.9698,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 33
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 33
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 32
+        }
+      ]
+    },
+    {
+      "name": "set_000999",
+      "engine": "dgqt",
+      "seconds": 3.959,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 19,
+      "WA": 2066959.8595,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        }
+      ]
+    },
+    {
+      "name": "set_000999",
+      "engine": "hkt",
+      "seconds": 5.119,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 19,
+      "WA": 2066959.8595,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        }
+      ]
+    },
+    {
+      "name": "set_000999",
+      "engine": "it",
+      "seconds": 4.975,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 18,
+      "WA": 2431856.709,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 18
+        }
+      ]
+    },
+    {
+      "name": "set_000999",
+      "engine": "ultimate",
+      "seconds": 5.483,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 19,
+      "WA": 2066959.8595,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 19
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 18
+        }
+      ]
+    }
+  ]
+}

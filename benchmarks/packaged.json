@@ -1,0 +1,56 @@
+{
+  "budget": 25,
+  "lanes": 1,
+  "rows": [
+    {
+      "name": "syn_06_exact_fit_tight",
+      "engine": "ultimate",
+      "sets": 1,
+      "WA": 100,
+      "seconds": 0.903,
+      "valid": true,
+      "outcome": "ok",
+      "winner": "dgqt"
+    },
+    {
+      "name": "syn_18_radius1_stress",
+      "engine": "ultimate",
+      "sets": 1153845,
+      "WA": 5375089.0246,
+      "seconds": 16.442,
+      "valid": true,
+      "outcome": "ok",
+      "winner": "dgqt"
+    },
+    {
+      "name": "syn_19_tiny_rect_oom",
+      "engine": "ultimate",
+      "sets": 200000,
+      "WA": 8999980,
+      "seconds": 8.438,
+      "valid": true,
+      "outcome": "ok",
+      "winner": "dgqt"
+    },
+    {
+      "name": "syn_03_concave_LTU",
+      "engine": "ultimate",
+      "sets": 7,
+      "WA": 932435.8483,
+      "seconds": 1.403,
+      "valid": true,
+      "outcome": "ok",
+      "winner": "hkt"
+    },
+    {
+      "name": "set_000000",
+      "engine": "ultimate",
+      "sets": 30,
+      "WA": 1472150.6739,
+      "seconds": 9.406,
+      "valid": true,
+      "outcome": "ok",
+      "winner": "hkt"
+    }
+  ]
+}

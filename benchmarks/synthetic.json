@@ -1,0 +1,363 @@
+{
+  "budget": 25,
+  "lanes": 2,
+  "rows": [
+    {
+      "name": "syn_03_concave_LTU",
+      "engine": "dgqt",
+      "seconds": 66.211,
+      "valid": false,
+      "official_json_valid": true,
+      "outcome": "timeout",
+      "sets": 0,
+      "WA": 2880000,
+      "winner": null,
+      "workers": []
+    },
+    {
+      "name": "syn_03_concave_LTU",
+      "engine": "hkt",
+      "seconds": 1.215,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 7,
+      "WA": 932435.8483,
+      "winner": "hkt",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 7
+        }
+      ]
+    },
+    {
+      "name": "syn_03_concave_LTU",
+      "engine": "it",
+      "seconds": 65.002,
+      "valid": false,
+      "official_json_valid": true,
+      "outcome": "timeout",
+      "sets": 0,
+      "WA": 2880000,
+      "winner": null,
+      "workers": []
+    },
+    {
+      "name": "syn_03_concave_LTU",
+      "engine": "ultimate",
+      "seconds": 23.014,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 8,
+      "WA": 654212.398,
+      "winner": "it",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 7
+        },
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 7
+        },
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 8
+        },
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 7
+        }
+      ]
+    },
+    {
+      "name": "syn_06_exact_fit_tight",
+      "engine": "dgqt",
+      "seconds": 0.142,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 1,
+      "WA": 100,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 1
+        }
+      ]
+    },
+    {
+      "name": "syn_06_exact_fit_tight",
+      "engine": "hkt",
+      "seconds": 0.144,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 0,
+      "WA": 20100,
+      "winner": "empty",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 0
+        }
+      ]
+    },
+    {
+      "name": "syn_06_exact_fit_tight",
+      "engine": "it",
+      "seconds": 0.116,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 0,
+      "WA": 20100,
+      "winner": "empty",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 0
+        }
+      ]
+    },
+    {
+      "name": "syn_06_exact_fit_tight",
+      "engine": "ultimate",
+      "seconds": 0.123,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 1,
+      "WA": 100,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 1
+        }
+      ]
+    },
+    {
+      "name": "syn_08_impossible_clearance",
+      "engine": "dgqt",
+      "seconds": 0.28,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 0,
+      "WA": 20000,
+      "winner": "empty",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 0
+        }
+      ]
+    },
+    {
+      "name": "syn_08_impossible_clearance",
+      "engine": "hkt",
+      "seconds": 0.131,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 0,
+      "WA": 20000,
+      "winner": "empty",
+      "workers": [
+        {
+          "name": "hkt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 0
+        }
+      ]
+    },
+    {
+      "name": "syn_08_impossible_clearance",
+      "engine": "it",
+      "seconds": 0.115,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 0,
+      "WA": 20000,
+      "winner": "empty",
+      "workers": [
+        {
+          "name": "it",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 0
+        }
+      ]
+    },
+    {
+      "name": "syn_08_impossible_clearance",
+      "engine": "ultimate",
+      "seconds": 0.143,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 0,
+      "WA": 20000,
+      "winner": "empty",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 0
+        }
+      ]
+    },
+    {
+      "name": "syn_18_radius1_stress",
+      "engine": "dgqt",
+      "seconds": 11.518,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 1153845,
+      "WA": 5375089.0246,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 1153845
+        }
+      ]
+    },
+    {
+      "name": "syn_18_radius1_stress",
+      "engine": "hkt",
+      "seconds": 0.044,
+      "valid": false,
+      "official_json_valid": true,
+      "outcome": "skipped",
+      "sets": 0,
+      "WA": 9000000,
+      "winner": "empty",
+      "workers": []
+    },
+    {
+      "name": "syn_18_radius1_stress",
+      "engine": "it",
+      "seconds": 0.043,
+      "valid": false,
+      "official_json_valid": true,
+      "outcome": "skipped",
+      "sets": 0,
+      "WA": 9000000,
+      "winner": "empty",
+      "workers": []
+    },
+    {
+      "name": "syn_18_radius1_stress",
+      "engine": "ultimate",
+      "seconds": 11.498,
+      "valid": true,
+      "official_json_valid": true,
+      "outcome": "ok",
+      "sets": 1153845,
+      "WA": 5375089.0246,
+      "winner": "dgqt",
+      "workers": [
+        {
+          "name": "dgqt",
+          "status": "ok",
+          "code": 0,
+          "valid": true,
+          "sets": 1153845
+        }
+      ]
+    },
+    {
+      "name": "syn_19_tiny_rect_oom",
+      "engine": "dgqt",
+      "seconds": 174.705,
+      "valid": false,
+      "official_json_valid": true,
+      "outcome": "timeout",
+      "sets": 0,
+      "WA": 9000000,
+      "winner": null,
+      "workers": []
+    },
+    {
+      "name": "syn_19_tiny_rect_oom",
+      "engine": "hkt",
+      "seconds": 0.041,
+      "valid": false,
+      "official_json_valid": true,
+      "outcome": "skipped",
+      "sets": 0,
+      "WA": 9000000,
+      "winner": "empty",
+      "workers": []
+    },
+    {
+      "name": "syn_19_tiny_rect_oom",
+      "engine": "it",
+      "seconds": 0.038,
+      "valid": false,
+      "official_json_valid": true,
+      "outcome": "skipped",
+      "sets": 0,
+      "WA": 9000000,
+      "winner": "empty",
+      "workers": []
+    },
+    {
+      "name": "syn_19_tiny_rect_oom",
+      "engine": "ultimate",
+      "seconds": 174.36,
+      "valid": false,
+      "official_json_valid": true,
+      "outcome": "timeout",
+      "sets": 0,
+      "WA": 9000000,
+      "winner": null,
+      "workers": []
+    }
+  ]
+}
